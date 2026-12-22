@@ -33,4 +33,9 @@ No workspace, com a saída de rede fechada, leia o mesmo arquivo pelo Git Folder
 
 ## Trocar de versão
 
-Um PR muda o commit em todos os links deste arquivo e registra em [`decisoes.md`](decisoes.md) o que mudou no desenho.
+Desenho e skills mudam juntos, no mesmo PR:
+
+1. Trocar o commit em todos os links deste arquivo.
+2. Substituir as pastas `sdd-*` de `.agents/skills/` pelas do commit novo, sem alteração.
+3. Trocar o commit e conferir os créditos em [`THIRD_PARTY_NOTICES.md`](../../THIRD_PARTY_NOTICES.md).
+4. Registrar em [`decisoes.md`](decisoes.md) o commit novo e o que mudou.
