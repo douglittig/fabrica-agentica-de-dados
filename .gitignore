@@ -1,0 +1,42 @@
+# Segredos e credenciais
+.env
+.env.*
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secret*.json
+.databrickscfg
+.netrc
+
+# Valores reais do ambiente
+/ambiente/
+
+# Estado local do Databricks e do Terraform
+.databricks/
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Configuração local de agentes
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# Sistema e editor
+.DS_Store
+.vscode/
+.idea/
+*.log
